@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from petri_interfaces/srv/MoveGantry.srv
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "MoveGantry.srv" "\n"
+      "Command the gantry to an absolute Cartesian position.")
+    struct MoveGantry_Request {
+      float x_mm;
+
+      float y_mm;
+
+      @verbatim (language="comment", text=
+        "0 = use default (10 s)")
+      float timeout_s;
+    };
+    struct MoveGantry_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

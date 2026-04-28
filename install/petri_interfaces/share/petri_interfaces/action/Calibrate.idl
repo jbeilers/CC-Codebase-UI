@@ -1,0 +1,52 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from petri_interfaces/action/Calibrate.action
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Calibrate.action" "\n"
+      "Run calibration sequence (laser centre, XY zero, Z zero).")
+    struct Calibrate_Goal {
+      @verbatim (language="comment", text=
+        "Goal" "\n"
+        "Run laser/camera centre calibration")
+      boolean calibrate_laser;
+
+      @verbatim (language="comment", text=
+        "Run XY workspace calibration")
+      boolean calibrate_xy;
+
+      @verbatim (language="comment", text=
+        "Run Z height calibration")
+      boolean calibrate_z;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Calibrate_Result {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "Measured laser centre offset in X")
+      float laser_offset_mm;
+
+      @verbatim (language="comment", text=
+        "Measured Z reference height")
+      float z_reference_mm;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Calibrate_Feedback {
+      @verbatim (language="comment", text=
+        "\"laser\", \"xy\", \"z\", \"complete\"")
+      string phase;
+
+      @verbatim (language="comment", text=
+        "0.0 – 1.0")
+      float progress;
+    };
+  };
+};

@@ -1,0 +1,17 @@
+# Calibrate.action
+# Run calibration sequence (laser centre, XY zero, Z zero).
+
+# Goal
+bool calibrate_laser  # Run laser/camera centre calibration
+bool calibrate_xy     # Run XY workspace calibration
+bool calibrate_z      # Run Z height calibration
+---
+# Result
+bool   success
+string message
+float32 laser_offset_mm   # Measured laser centre offset in X
+float32 z_reference_mm    # Measured Z reference height
+---
+# Feedback
+string phase       # "laser", "xy", "z", "complete"
+float32 progress   # 0.0 – 1.0

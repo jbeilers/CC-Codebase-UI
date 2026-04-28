@@ -1,0 +1,7 @@
+# EStop.srv
+# Trigger or clear emergency stop.
+
+bool trigger   # true = e-stop, false = clear (reset to IDLE)
+---
+bool   success
+string message

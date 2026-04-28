@@ -1,0 +1,10 @@
+# MoveLeadScrew.srv
+# Move one lead screw by a fixed distance in a given direction.
+
+uint8   screw_id      # 0=Device1_Screw1, 1=Device1_Screw2, 2=Device2_Screw1, 3=Device2_Screw2
+float32 dist_mm       # Distance to travel (mm)
+float32 speed_mm_s    # Travel speed (mm/s); 0 = use firmware default
+bool    direction_up  # true = up, false = down
+---
+bool   success
+string message

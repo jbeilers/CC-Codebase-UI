@@ -1,0 +1,15 @@
+# Home.action
+# Homes all axes (Z → Y → X) using limit switches.
+
+# Goal (empty — no parameters needed)
+bool full_home   # true = home all axes, false = gantry only (XY)
+---
+# Result
+bool   success
+string message
+float32 home_x_mm    # Final X after homing (should be 0)
+float32 home_y_mm    # Final Y after homing (should be 0)
+---
+# Feedback
+string current_axis  # "Z", "Y", "X", or "complete"
+float32 progress     # 0.0 – 1.0

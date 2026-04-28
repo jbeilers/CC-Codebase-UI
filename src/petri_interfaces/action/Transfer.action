@@ -1,0 +1,25 @@
+# Transfer.action
+# Full petri dish callus transfer sequence.
+# Mirrors the 10-step TransferOperation on the Teensy.
+
+# Goal
+float32 src_x_mm      # Source dish X position
+float32 src_y_mm      # Source dish Y position
+float32 dst_x_mm      # Destination dish X position
+float32 dst_y_mm      # Destination dish Y position
+uint8   count         # Number of calluses to transfer (1 = first detected)
+bool    auto_detect   # If true, scan source dish first; else use callus_x/y
+float32 callus_x_mm   # Manual callus X (used only if auto_detect=false)
+float32 callus_y_mm   # Manual callus Y (used only if auto_detect=false)
+---
+# Result
+bool    success
+string  message
+uint8   transferred   # Number of calluses successfully transferred
+petri_interfaces/CallusMap scan_result  # Scan result (populated if auto_detect=true)
+---
+# Feedback
+uint8  step            # Current step number (1–10)
+string step_name       # Human-readable step description
+float32 progress       # 0.0 – 1.0
+string status_detail   # Extra detail (e.g. calluses found, position reached)

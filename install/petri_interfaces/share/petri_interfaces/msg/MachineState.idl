@@ -1,0 +1,59 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from petri_interfaces/msg/MachineState.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module petri_interfaces {
+  module msg {
+    typedef float float__4[4];
+    module MachineState_Constants {
+      @verbatim (language="comment", text=
+        "System status enum (mirrors Teensy SystemStatus)")
+      const uint8 STATUS_IDLE = 0;
+      const uint8 STATUS_HOMING = 1;
+      const uint8 STATUS_RUNNING = 2;
+      const uint8 STATUS_PAUSED = 3;
+      const uint8 STATUS_FAULT = 4;
+      const uint8 STATUS_ESTOP = 5;
+    };
+    @verbatim (language="comment", text=
+      "MachineState.msg" "\n"
+      "Published by teensy_bridge at ~10 Hz from Teensy JSON status broadcasts.")
+    struct MachineState {
+      std_msgs::msg::Header header;
+
+      uint8 status;
+
+      @verbatim (language="comment", text=
+        "Gantry")
+      float gantry_x_mm;
+
+      float gantry_y_mm;
+
+      float gantry_vx_mm_s;
+
+      float gantry_vy_mm_s;
+
+      boolean gantry_homed;
+
+      boolean gantry_moving;
+
+      @verbatim (language="comment", text=
+        "Lead screws (4x)")
+      float__4 screw_pos_mm;
+
+      @verbatim (language="comment", text=
+        "Limit switches")
+      boolean switch_x;
+
+      boolean switch_y;
+
+      boolean switch_z;
+
+      @verbatim (language="comment", text=
+        "Connection")
+      boolean teensy_connected;
+    };
+  };
+};
