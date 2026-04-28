@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from petri_interfaces/msg/CallusPosition.msg
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "CallusPosition.msg" "\n"
+      "A single detected callus position in machine coordinates.")
+    struct CallusPosition {
+      @verbatim (language="comment", text=
+        "X position in gantry frame")
+      float x_mm;
+
+      @verbatim (language="comment", text=
+        "Y position in gantry frame")
+      float y_mm;
+    };
+  };
+};

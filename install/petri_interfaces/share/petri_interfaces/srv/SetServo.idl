@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from petri_interfaces/srv/SetServo.srv
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "SetServo.srv" "\n"
+      "Command a single servo to a target angle.")
+    struct SetServo_Request {
+      @verbatim (language="comment", text=
+        "0-3 = MG996R, 4 = STS3215")
+      uint8 servo_id;
+
+      @verbatim (language="comment", text=
+        "Target angle")
+      float angle_deg;
+
+      @verbatim (language="comment", text=
+        "STS3215 only: speed in counts/s (0 = max). Ignored for MG996R.")
+      uint16 speed;
+    };
+    struct SetServo_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

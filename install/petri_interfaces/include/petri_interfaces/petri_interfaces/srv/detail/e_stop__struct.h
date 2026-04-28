@@ -1,0 +1,103 @@
+// generated from rosidl_generator_c/resource/idl__struct.h.em
+// with input from petri_interfaces:srv/EStop.idl
+// generated code does not contain a copyright notice
+
+// IWYU pragma: private, include "petri_interfaces/srv/e_stop.h"
+
+
+#ifndef PETRI_INTERFACES__SRV__DETAIL__E_STOP__STRUCT_H_
+#define PETRI_INTERFACES__SRV__DETAIL__E_STOP__STRUCT_H_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+
+// Constants defined in the message
+
+/// Struct defined in srv/EStop in the package petri_interfaces.
+typedef struct petri_interfaces__srv__EStop_Request
+{
+  /// true = e-stop, false = clear (reset to IDLE)
+  bool trigger;
+} petri_interfaces__srv__EStop_Request;
+
+// Struct for a sequence of petri_interfaces__srv__EStop_Request.
+typedef struct petri_interfaces__srv__EStop_Request__Sequence
+{
+  petri_interfaces__srv__EStop_Request * data;
+  /// The number of valid items in data
+  size_t size;
+  /// The number of allocated items in data
+  size_t capacity;
+} petri_interfaces__srv__EStop_Request__Sequence;
+
+// Constants defined in the message
+
+// Include directives for member types
+// Member 'message'
+#include "rosidl_runtime_c/string.h"
+
+/// Struct defined in srv/EStop in the package petri_interfaces.
+typedef struct petri_interfaces__srv__EStop_Response
+{
+  bool success;
+  rosidl_runtime_c__String message;
+} petri_interfaces__srv__EStop_Response;
+
+// Struct for a sequence of petri_interfaces__srv__EStop_Response.
+typedef struct petri_interfaces__srv__EStop_Response__Sequence
+{
+  petri_interfaces__srv__EStop_Response * data;
+  /// The number of valid items in data
+  size_t size;
+  /// The number of allocated items in data
+  size_t capacity;
+} petri_interfaces__srv__EStop_Response__Sequence;
+
+// Constants defined in the message
+
+// Include directives for member types
+// Member 'info'
+#include "service_msgs/msg/detail/service_event_info__struct.h"
+
+// constants for array fields with an upper bound
+// request
+enum
+{
+  petri_interfaces__srv__EStop_Event__request__MAX_SIZE = 1
+};
+// response
+enum
+{
+  petri_interfaces__srv__EStop_Event__response__MAX_SIZE = 1
+};
+
+/// Struct defined in srv/EStop in the package petri_interfaces.
+typedef struct petri_interfaces__srv__EStop_Event
+{
+  service_msgs__msg__ServiceEventInfo info;
+  petri_interfaces__srv__EStop_Request__Sequence request;
+  petri_interfaces__srv__EStop_Response__Sequence response;
+} petri_interfaces__srv__EStop_Event;
+
+// Struct for a sequence of petri_interfaces__srv__EStop_Event.
+typedef struct petri_interfaces__srv__EStop_Event__Sequence
+{
+  petri_interfaces__srv__EStop_Event * data;
+  /// The number of valid items in data
+  size_t size;
+  /// The number of allocated items in data
+  size_t capacity;
+} petri_interfaces__srv__EStop_Event__Sequence;
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // PETRI_INTERFACES__SRV__DETAIL__E_STOP__STRUCT_H_

@@ -1,0 +1,44 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from petri_interfaces/action/Home.action
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Home.action" "\n"
+      "Homes all axes (Z → Y → X) using limit switches.")
+    struct Home_Goal {
+      @verbatim (language="comment", text=
+        "Goal (empty — no parameters needed)" "\n"
+        "true = home all axes, false = gantry only (XY)")
+      boolean full_home;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Home_Result {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "Final X after homing (should be 0)")
+      float home_x_mm;
+
+      @verbatim (language="comment", text=
+        "Final Y after homing (should be 0)")
+      float home_y_mm;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Home_Feedback {
+      @verbatim (language="comment", text=
+        "\"Z\", \"Y\", \"X\", or \"complete\"")
+      string current_axis;
+
+      @verbatim (language="comment", text=
+        "0.0 – 1.0")
+      float progress;
+    };
+  };
+};

@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from petri_interfaces/srv/SetDCMotor.srv
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "SetDCMotor.srv" "\n"
+      "Set speed and direction of one DC motor (L298N H-bridge).")
+    struct SetDCMotor_Request {
+      @verbatim (language="comment", text=
+        "0 = Motor A, 1 = Motor B")
+      uint8 motor_id;
+
+      @verbatim (language="comment", text=
+        "0.0–1.0 normalized duty cycle")
+      float speed_pct;
+
+      @verbatim (language="comment", text=
+        "\"fwd\", \"rev\", \"stop\", \"coast\", \"brake\"")
+      string mode;
+    };
+    struct SetDCMotor_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

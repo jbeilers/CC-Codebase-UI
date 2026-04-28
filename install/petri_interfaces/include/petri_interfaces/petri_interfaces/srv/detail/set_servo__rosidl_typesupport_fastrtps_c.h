@@ -1,0 +1,210 @@
+// generated from rosidl_typesupport_fastrtps_c/resource/idl__rosidl_typesupport_fastrtps_c.h.em
+// with input from petri_interfaces:srv/SetServo.idl
+// generated code does not contain a copyright notice
+#ifndef PETRI_INTERFACES__SRV__DETAIL__SET_SERVO__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+#define PETRI_INTERFACES__SRV__DETAIL__SET_SERVO__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+
+
+#include <stddef.h>
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "petri_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+#include "petri_interfaces/srv/detail/set_servo__struct.h"
+#include "fastcdr/Cdr.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_petri_interfaces__srv__SetServo_Request(
+  const petri_interfaces__srv__SetServo_Request * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_deserialize_petri_interfaces__srv__SetServo_Request(
+  eprosima::fastcdr::Cdr &,
+  petri_interfaces__srv__SetServo_Request * ros_message);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_petri_interfaces__srv__SetServo_Request(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_petri_interfaces__srv__SetServo_Request(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_key_petri_interfaces__srv__SetServo_Request(
+  const petri_interfaces__srv__SetServo_Request * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_key_petri_interfaces__srv__SetServo_Request(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_key_petri_interfaces__srv__SetServo_Request(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, petri_interfaces, srv, SetServo_Request)();
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include <stddef.h>
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+// already included above
+// #include "petri_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+// already included above
+// #include "petri_interfaces/srv/detail/set_servo__struct.h"
+// already included above
+// #include "fastcdr/Cdr.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_petri_interfaces__srv__SetServo_Response(
+  const petri_interfaces__srv__SetServo_Response * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_deserialize_petri_interfaces__srv__SetServo_Response(
+  eprosima::fastcdr::Cdr &,
+  petri_interfaces__srv__SetServo_Response * ros_message);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_petri_interfaces__srv__SetServo_Response(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_petri_interfaces__srv__SetServo_Response(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_key_petri_interfaces__srv__SetServo_Response(
+  const petri_interfaces__srv__SetServo_Response * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_key_petri_interfaces__srv__SetServo_Response(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_key_petri_interfaces__srv__SetServo_Response(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, petri_interfaces, srv, SetServo_Response)();
+
+#ifdef __cplusplus
+}
+#endif
+
+// already included above
+// #include <stddef.h>
+// already included above
+// #include "rosidl_runtime_c/message_type_support_struct.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+// already included above
+// #include "petri_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+// already included above
+// #include "petri_interfaces/srv/detail/set_servo__struct.h"
+// already included above
+// #include "fastcdr/Cdr.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_petri_interfaces__srv__SetServo_Event(
+  const petri_interfaces__srv__SetServo_Event * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_deserialize_petri_interfaces__srv__SetServo_Event(
+  eprosima::fastcdr::Cdr &,
+  petri_interfaces__srv__SetServo_Event * ros_message);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_petri_interfaces__srv__SetServo_Event(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_petri_interfaces__srv__SetServo_Event(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+bool cdr_serialize_key_petri_interfaces__srv__SetServo_Event(
+  const petri_interfaces__srv__SetServo_Event * ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t get_serialized_size_key_petri_interfaces__srv__SetServo_Event(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+size_t max_serialized_size_key_petri_interfaces__srv__SetServo_Event(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, petri_interfaces, srv, SetServo_Event)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#include "rosidl_runtime_c/service_type_support_struct.h"
+// already included above
+// #include "rosidl_typesupport_interface/macros.h"
+// already included above
+// #include "petri_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_petri_interfaces
+const rosidl_service_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__SERVICE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, petri_interfaces, srv, SetServo)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // PETRI_INTERFACES__SRV__DETAIL__SET_SERVO__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_

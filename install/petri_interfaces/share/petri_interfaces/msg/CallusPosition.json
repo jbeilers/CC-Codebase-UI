@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "petri_interfaces/msg/CallusPosition",
+      "fields": [
+        {
+          "name": "x_mm",
+          "type": {
+            "type_id": 10,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "y_mm",
+          "type": {
+            "type_id": 10,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "petri_interfaces/msg/CallusPosition",
+      "hash_string": "RIHS01_bd2093e1f92af762baecdf53b1f1db6a38b1efc07e7d84219f64f03cb315d50a"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from petri_interfaces/srv/MoveLeadScrew.srv
+// generated code does not contain a copyright notice
+
+
+module petri_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "MoveLeadScrew.srv" "\n"
+      "Move one lead screw by a fixed distance in a given direction.")
+    struct MoveLeadScrew_Request {
+      @verbatim (language="comment", text=
+        "0=Device1_Screw1, 1=Device1_Screw2, 2=Device2_Screw1, 3=Device2_Screw2")
+      uint8 screw_id;
+
+      @verbatim (language="comment", text=
+        "Distance to travel (mm)")
+      float dist_mm;
+
+      @verbatim (language="comment", text=
+        "Travel speed (mm/s); 0 = use firmware default")
+      float speed_mm_s;
+
+      @verbatim (language="comment", text=
+        "true = up, false = down")
+      boolean direction_up;
+    };
+    struct MoveLeadScrew_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

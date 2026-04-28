@@ -1,0 +1,11 @@
+# SendCommand.srv
+# Low-level: send an arbitrary JSON command to the Teensy and get the ack.
+# Use higher-level services/actions where possible.
+
+string cmd       # e.g. "home", "stop", "estop", "status"
+float32 x        # Optional param
+float32 y        # Optional param
+uint8   count    # Optional param
+---
+bool   success
+string response  # Raw response string from Teensy, or error message

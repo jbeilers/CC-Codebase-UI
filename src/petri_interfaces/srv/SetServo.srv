@@ -1,0 +1,9 @@
+# SetServo.srv
+# Command a single servo to a target angle.
+
+uint8   servo_id   # 0-3 = MG996R, 4 = STS3215
+float32 angle_deg  # Target angle
+uint16  speed      # STS3215 only: speed in counts/s (0 = max). Ignored for MG996R.
+---
+bool   success
+string message

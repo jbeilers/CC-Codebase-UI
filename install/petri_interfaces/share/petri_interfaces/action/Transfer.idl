@@ -1,0 +1,82 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from petri_interfaces/action/Transfer.action
+// generated code does not contain a copyright notice
+
+#include "petri_interfaces/msg/CallusMap.idl"
+
+module petri_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Transfer.action" "\n"
+      "Full petri dish callus transfer sequence." "\n"
+      "Mirrors the 10-step TransferOperation on the Teensy.")
+    struct Transfer_Goal {
+      @verbatim (language="comment", text=
+        "Goal" "\n"
+        "Source dish X position")
+      float src_x_mm;
+
+      @verbatim (language="comment", text=
+        "Source dish Y position")
+      float src_y_mm;
+
+      @verbatim (language="comment", text=
+        "Destination dish X position")
+      float dst_x_mm;
+
+      @verbatim (language="comment", text=
+        "Destination dish Y position")
+      float dst_y_mm;
+
+      @verbatim (language="comment", text=
+        "Number of calluses to transfer (1 = first detected)")
+      uint8 count;
+
+      @verbatim (language="comment", text=
+        "If true, scan source dish first; else use callus_x/y")
+      boolean auto_detect;
+
+      @verbatim (language="comment", text=
+        "Manual callus X (used only if auto_detect=false)")
+      float callus_x_mm;
+
+      @verbatim (language="comment", text=
+        "Manual callus Y (used only if auto_detect=false)")
+      float callus_y_mm;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Transfer_Result {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "Number of calluses successfully transferred")
+      uint8 transferred;
+
+      @verbatim (language="comment", text=
+        "Scan result (populated if auto_detect=true)")
+      petri_interfaces::msg::CallusMap scan_result;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Transfer_Feedback {
+      @verbatim (language="comment", text=
+        "Current step number (1–10)")
+      uint8 step;
+
+      @verbatim (language="comment", text=
+        "Human-readable step description")
+      string step_name;
+
+      @verbatim (language="comment", text=
+        "0.0 – 1.0")
+      float progress;
+
+      @verbatim (language="comment", text=
+        "Extra detail (e.g. calluses found, position reached)")
+      string status_detail;
+    };
+  };
+};

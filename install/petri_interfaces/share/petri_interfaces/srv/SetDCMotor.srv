@@ -1,0 +1,9 @@
+# SetDCMotor.srv
+# Set speed and direction of one DC motor (L298N H-bridge).
+
+uint8   motor_id   # 0 = Motor A, 1 = Motor B
+float32 speed_pct  # 0.0–1.0 normalized duty cycle
+string  mode       # "fwd", "rev", "stop", "coast", "brake"
+---
+bool   success
+string message

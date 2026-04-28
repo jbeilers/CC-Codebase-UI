@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>petri_vision</name>
+  <version>0.1.0</version>
+  <description>
+    Callus detection node. Subscribes to PixelFrame (TSL1401 128-pixel rows)
+    and publishes CallusMap after each full dish scan.
+    Port of include/testing/callus_detect.h.
+  </description>
+  <maintainer email="todo@example.com">CC Team</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>petri_interfaces</depend>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

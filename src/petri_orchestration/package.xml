@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>petri_orchestration</name>
+  <version>0.1.0</version>
+  <description>
+    High-level orchestration node. Coordinates teensy_bridge and petri_vision
+    to run the full transfer workflow as a ROS 2 action server.
+  </description>
+  <maintainer email="todo@example.com">CC Team</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>petri_interfaces</depend>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
